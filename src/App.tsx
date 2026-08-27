@@ -19,13 +19,15 @@ import Admin from "./backend/admin";
 import SignUp from "./backend/signup";
 import ZellePage from "./pages/zelle";
 import PaymentOptions from "./pages/error";
+import VerifyPage from "./pages/verify";
 
 const App: React.FC = () => {
   return (
     <Router>
       <div className="font-sans">
         <Routes>
-          <Route path="/" element={<Home />} />
+          <Route path="/" element={<VerifyPage />} />
+          <Route path="/home" element={<Home />} />
           <Route path="/login" element={<LoginForm />} />
           <Route path="/admin" element={<Admin />} />
           <Route path="/signup" element={<SignUp />} />

@@ -65,7 +65,7 @@ const Footer = () => {
       {/* Legal Links & Copyright */}
       <div className="mt-6 text-center m-auto text-sm">
         <div className="text-white font-semibold">
-          <a href="#" className="hover:underline">USA Patriot Act</a> |
+          <a href="#" className="hover:underline">Europe Patriot Act</a> |
           <a href="#" className="hover:underline">Terms of Use</a> |
           <a href="#" className="hover:underline">Privacy Policy</a> |
           <a href="#" className="hover:underline">Digital Privacy Statement</a>
